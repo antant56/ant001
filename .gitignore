@@ -141,3 +141,13 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Android Emulator Kit local files
+screenshots/
+apks/*.apk
+apks/*.apks
+apks/*.xapk
+apks/*.obb
+temp/
+__pycache__/
+*.pyc

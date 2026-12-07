@@ -1,0 +1,21 @@
+{
+  "AvdName": "Redmi_Note_10_Pro",
+  "DisplayName": "Redmi Note 10 Pro",
+  "SdkRoot": "C:\\Android\\Sdk",
+  "AvdHome": "C:\\Android\\avd",
+  "ApiLevel": 33,
+  "ImageVariant": "google_apis_playstore",
+  "Abi": "x86_64",
+  "RamMB": "auto",
+  "CpuCores": "auto",
+  "StorageGB": 16,
+  "SdCardMB": 4096,
+  "GpuMode": "auto",
+  "UseSkin": true,
+  "ScreenWidth": 1080,
+  "ScreenHeight": 2400,
+  "ScreenDensity": 440,
+  "VmHeapMB": 512,
+  "Timezone": "Asia/Bangkok",
+  "HideSoftKeyboardWithHardKeyboard": false
+}
